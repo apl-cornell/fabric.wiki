@@ -10,7 +10,7 @@ This acts as a central hub for notes on various parts of Fabric and how it is de
 * [Commit Protocol](Commit-Protocol)
 * [Runtime Security](Runtime-Security)
 * [Update Subscriptions](Update-Subscriptions)
-* [Dissemination Layer](Dissemination Layer)
+* [Dissemination Layer](Dissemination-Layer)
 
 ## Compiler
 * [FabIL Compiler](FabIL-Compiler)
