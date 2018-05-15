@@ -9,6 +9,7 @@ This acts as a central hub for notes on various parts of Fabric and how it is de
 * [Store Runtime](Store-Runtime)
 * [Commit Protocol](Commit-Protocol)
 * [Runtime Security](Runtime-Security)
+* [Update Subscriptions](Update-Subscriptions)
 
 ## Compiler
 * [FabIL Compiler](FabIL-Compiler)
