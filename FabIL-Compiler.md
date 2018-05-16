@@ -1,0 +1,3 @@
+The FabIL compiler is responsible for translating FabIL code into Java code that can be run using the [Fabric runtime](Worker-Runtime).  Most of this is focused on the distributed computing features of Fabric such as distributed persistent objects, [transactions](Commit-Protocol), and [remote calls](Remote-Calls).
+
+*Note:* This should be expanded with a more thorough walkthrough of the details for passes, checks, and code transformations performed by the FabIL compiler.
