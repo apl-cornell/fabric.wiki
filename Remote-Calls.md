@@ -8,7 +8,7 @@ where the variable `obj` is a Fabric object and `wrkr` is a [RemoteWorker](https
 
 When the remote call is compiled, the compiler introduces appropriate security checks both on the caller and callee to ensure that the call is information flow secure.
 
-The caller will wait until the call completes and returns a result if the method has a non-`void` return type.  If the call is run within the context of a transaction, `wrkr` will act as a cohort during the (commit protocol)[Commit-Protocol] for the calling worker for preparing any reads and writes performed during the call.
+The caller will wait until the call completes and returns a result if the method has a non-`void` return type.  If the call is run within the context of a transaction, `wrkr` will act as a cohort during the [commit protocol](Commit-Protocol) for the calling worker for preparing any reads and writes performed during the call.
 
 # Using remote calls in FabIL
 TODO
