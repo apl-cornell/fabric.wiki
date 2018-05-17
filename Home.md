@@ -19,6 +19,7 @@ This acts as a central hub for notes on various parts of Fabric and how it is de
 ## Language and Development Features
 * [Writing FabIL](Writing-FabIL)
 * [Writing Fabric](Writing-Fabric)
+* [Writing Native Code and Signatures](Native-Code-and-Signatures)
 * [Remote Calls](Remote-Calls)
 * [Label Rules](Label-Rules)
 * [Debugging and Measuring Fabric Programs](Debugging-and-Measuring-Fabric-Programs)
